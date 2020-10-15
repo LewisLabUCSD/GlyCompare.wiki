@@ -10,33 +10,115 @@ If you run into RAM exceed problems, please contact us. We can run it for you on
 
 ## Input Files
 
-In the "Update your own dataset" page, the sections with "*" are required inputs. Please rigorously follow the naming instructions of your input files in the following sections. 
+On the "Update your own dataset" page, the sections with "*" are required inputs. Please rigorously follow the naming instructions of your input files in the following sections. 
 
 ### Mandatory Inputs
 
-#### 1. Dataset Name
+#### a. Dataset Name
 
 - This is the name of your project. If your dataset is published, usually name it as \<last name of the first author\>_\<year published\> (i.e. Sibille_2016). 
 
-#### 2. Abundance Table
+#### b. Abundance Table
 
 - This is a CSV file named as \<Dataset Name\>_abundance_table.csv, where \<Dataset Name\> is exactly the one you filled in the Dataset Name section. 
 - The row entries are samples. The columns are glycans. The table is expected to contain column names as glycan names and row names as sample names. 
-[[https://github.com/LewisLabUCSD/GlyCompare/blob/dev/wiki_pictures/example_abundance_table.png]]
 
-#### 3. Variable Annotation
+  <details>
+    <summary>Click to see example</summary>
+    [[https://github.com/LewisLabUCSD/GlyCompare/blob/dev/wiki_pictures/example_abundance_table.png]]
+  </details>
+
+#### c. Variable Annotation
 
 - This is a CSV file named as \<Dataset Name\>_variable_annotation.csv, where \<Dataset Name\> is exactly the one you filled in the Dataset Name section. 
 - The annotation file should have a column called "Name" that contains glycan names. Dependent on whether your dataset is compositional or structural, the other required column is either "Glycan Structure" for structural data or "Composition" for compositional data. 
-<br><br>
-- Structure dataset variable annotation example: \
-[[https://github.com/LewisLabUCSD/GlyCompare/blob/dev/wiki_pictures/example_var_annot_structure.png]]
-<br><br>
-- Compositional dataset variable annotation example: \
-[[https://github.com/LewisLabUCSD/GlyCompare/blob/dev/wiki_pictures/example_var_annot_composition.png]]
+- Structureal data includes **IUPAC-extended, glycoCT, WURCS, glytoucan_id, and linear_code**. 
+      <details>
+         <summary>Click to see example</summary>
+         [[https://github.com/LewisLabUCSD/GlyCompare/blob/dev/wiki_pictures/example_var_annot_structure.png]]
+      </details>
+
+- Compositional data is of the form HexNAc(2)Hex(5), where HexNAc and Hex are glycans and (2) and (5) are their occurance times. 
+      <details>
+         <summary>Click to see example</summary>
+         [[https://github.com/LewisLabUCSD/GlyCompare/blob/dev/wiki_pictures/example_var_annot_composition.png]]
+      </details>
 
 ## Input Parameters
 
+On the "Run My Updated Dataset" page, you will need to input some parameters to proceed with the program. 
+
+### 1. Choose your dataset
+
+The uploaded datasets are shown in the dropdown menu. Please select yours. If you have run the selected dataset before, the program will remember your input parameters and it will auto-set parameters if you press "Auto parameters". 
+
+### 2. Choose your data type
+
+- Structure: set to Structure if you have the Glycan Structure column in your variable annotation file. The column could be IUPAC-extended, glycoCT, WURCS, glytoucan_id, or linear_code.
+- Composition: set to Composition if you have the Composition column in your variable annotation file. The data is of compositional form such as HexNAc(2)Hex(5)
+
+### 3. Fill in the information below if you selected Structure
+
+Fill in this section if you set Structure for data type above. 
+
+#### a. Select linkage information
+
+- linkage + structure: if your structural data contains linkage information.
+- structure: if your structural data doesn't contain linkage information. 
+
+#### b. Select input data structure syntax
+
+You can choose from IUPAC-extended, glycoCT, WURCS, glytoucan_id, and linear_code. Please select the one that your data contains.
+
+#### c. Select root
+
+##### Biosynth
+
+Select Biosynth if you want to restrict the analysis to a specified root
+
+- N-glycan: Specify the root to **GlcNAc**
+- O-glycan: Specify the root to **GalNAc**
+- HMO/glycolipids: Specify the root to **Gal(b1-4)Glc (lactose)**
+- Custom root: Specify the root to a custom monosaccharide(s). You need to input the glycoCT format of your custom root in the Custom core textbox below
+
+##### Epitope
+ 
+Select Epitope if you don't want to specify a single root. Then the analysis will run where every possible monosaccharide is a root. 
+
+#### d. Draw cluster map
+
+Check this if you want to draw cluster maps, including pseudo_profile_clustering, motif_cluster, profile_clustering
+
+<details>
+   <summary>Click to see pseudo_profile_clustering example</summary>
+   [[https://github.com/LewisLabUCSD/GlyCompare/blob/dev/wiki_pictures/example_pseudo_profile_clustering.svg]]
+</details>
+
+<details>
+   <summary>Click to see motif_cluster example</summary>
+   [[https://github.com/LewisLabUCSD/GlyCompare/blob/dev/wiki_pictures/example_motif_cluster.svg]]
+</details>
+
+<details>
+   <summary>Click to see profile_clustering example</summary>
+   [[https://github.com/LewisLabUCSD/GlyCompare/blob/dev/wiki_pictures/example_profile_clustering.svg]]
+</details>
+
+### 4. Fill in the information below if you selected Composition
+
+#### Specify custom summation network
+
+Currently under construction. 
+
+### 5. Please select input data normalization
+
+- no normalization: Use the raw abundance data
+- z-score normalization: [standard normalization](https://en.wikipedia.org/wiki/Standard_score)
+- probabilistic quotient normalization: A commonly seen normalization method in biological data described in [_Dieterle et al. 2006_](https://pubs.acs.org/doi/10.1021/ac051632c)
+
+### 6. Download reference motif vector
+
+The reference motif vector is synthesized through past datasets and is used during glyCompare analysis to generate more complete motifs. It is automatically expanded with new datasets. 
 
 
 # Install GlyCompare
