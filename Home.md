@@ -3,10 +3,12 @@ Welcome to the GlyCompare wiki!
 GlyCompare is a novel method wherein glycans from glycomic data are decomposed to a minimal set of intermediate substructures, thus incorporating shared intermediate glycan substructures into all comparisons of glycans.
 
 # Run GlyCompare on Website
-
 https://glycompare.herokuapp.com
 
-If you run into RAM exceed problems, please contact us. We can run it for you on our lab server. 
+If you run into RAM exceed problems, please try installing GlyCompare and run it locally. Otherwise, please contact us and we can run it for you on our lab server. 
+
+<details>
+    <summary>Click to see full section</summary>
 
 ## Input Files
 
@@ -120,5 +122,16 @@ Currently under construction.
 
 The reference motif vector is synthesized through past datasets and is used during glyCompare analysis to generate more complete motifs. It is automatically expanded with new datasets. 
 
+</details>
 
 # Install GlyCompare
+
+- `git clone` the glyCompare repository. 
+
+- Enter the repository and change to `dev` branch through `git checkout dev`
+
+- You will find an `environment.yml` file within the folder. To set up the dependencies for glyCompare, you need to set up a conda environment through 
+
+  `conda env create -f environment.yml`
+
+- Now you can use Jupyter notebook to open `glyCompare_working_bench.ipynb` and follow the instructions inside to proceed with glyCompare functions. 
