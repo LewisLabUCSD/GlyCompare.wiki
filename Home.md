@@ -72,7 +72,7 @@ You can choose from IUPAC-extended, glycoCT, WURCS, glytoucan_id, and linear_cod
 
 #### c. Select root
 
-##### Biosynth
+##### (1). Biosynth
 
 Select Biosynth if you want to restrict the analysis to a specified root
 
@@ -81,7 +81,7 @@ Select Biosynth if you want to restrict the analysis to a specified root
 - HMO/glycolipids: Specify the root to **Gal(b1-4)Glc (lactose)**
 - Custom root: Specify the root to a custom monosaccharide(s). You need to input the glycoCT format of your custom root in the Custom core textbox below
 
-##### Epitope
+##### (2). Epitope
  
 Select Epitope if you don't want to specify a single root. Then the analysis will run where every possible monosaccharide is a root. 
 
