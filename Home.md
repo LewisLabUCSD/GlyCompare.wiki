@@ -7,9 +7,6 @@ https://glycompare.herokuapp.com
 
 If you run into RAM exceed problems, please try installing GlyCompare and run it locally. Otherwise, please contact us and we can run it for you on our lab server. 
 
-<details>
-    <summary>Click to see full section</summary>
-
 ## Input Files
 
 On the "Update your own dataset" page, the sections with "*" are required inputs. Please rigorously follow the naming instructions of your input files in the following sections. 
@@ -121,8 +118,6 @@ Currently under construction.
 ### 6. Download reference motif vector
 
 The reference motif vector is synthesized through past datasets and is used during glyCompare analysis to generate more complete motifs. It is automatically expanded with new datasets. 
-
-</details>
 
 # Install GlyCompare
 
