@@ -69,7 +69,23 @@ Fill in this section if you set Structure for data type above.
 
 You can choose from IUPAC-extended, glycoCT, WURCS, glytoucan_id, and linear_code. Please select the one that your data contains.
 
-#### c. Select root
+#### c. Substructure Abundance Multiplier
+
+Whether to count the substructure occurrence in a single glycan once or the actual present times.
+
+- Binary: When constructing the substructure abundance table, each substructure is counted at most once in each glycan. 
+- Integer: When constructing the substructure abundance table, each substructure is counted the actual times it appears in each glycan.
+
+For example, A is count once in Ab3ANb4(NNa3)Ab4Gb if set to Binary and two times if set to Integer. 
+
+#### d. Substructure Abundance Normalization
+
+After glycans are decomposed to substructures, whether normalization is conducted.
+
+- Absolute: No normalization is conducted.
+- Relative: A normalization is conducted so that each element x is set to (x / sum of all elements). 
+
+#### e. Select root
 
 ##### (1). Biosynth
 
@@ -84,7 +100,7 @@ Select Biosynth if you want to restrict the analysis to a specified root
  
 Select Epitope if you don't want to specify a single root. Then the analysis will run where every possible monosaccharide is a root. 
 
-#### d. Draw cluster map
+#### f. Draw cluster map
 
 Check this if you want to draw cluster maps, including pseudo_profile_clustering, motif_cluster, profile_clustering
 
@@ -112,7 +128,7 @@ Currently under construction.
 ### 5. Please select input data normalization
 
 - no normalization: Use the raw abundance data
-- z-score normalization: [standard normalization](https://en.wikipedia.org/wiki/Standard_score)
+- min-max normalization: each element x is set to (x - min) / (max - min).
 - probabilistic quotient normalization: A commonly seen normalization method in biological data described in [_Dieterle et al. 2006_](https://pubs.acs.org/doi/10.1021/ac051632c)
 
 ### 6. Download reference motif vector
