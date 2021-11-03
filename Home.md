@@ -144,7 +144,7 @@ conda env create -f environment.yml
 
 ```
 
-- Now you can use Jupyter notebook to open `glyCompare_working_bench.ipynb` and follow the instructions inside to proceed with glyCompare functions. 
+Now you can use Jupyter notebook to open `glyCompare_working_bench.ipynb` and follow the instructions inside to proceed with glyCompare functions. 
 
 # Install GlyCompareCT 
 
