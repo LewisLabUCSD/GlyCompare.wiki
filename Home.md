@@ -1,6 +1,9 @@
 Welcome to the GlyCompare wiki!
 # What is GlyCompare?
-GlyCompare is a novel method wherein glycans from glycomic data are decomposed to a minimal set of intermediate substructures, thus incorporating shared intermediate glycan substructures into all comparisons of glycans.
+GlyCompare is a novel method wherein glycans from glycomic data are decomposed to a minimal set of intermediate substructures, thus incorporating shared intermediate glycan substructures into all comparisons of glycans. 
+
+Currently, GlyCompare is available as a Python package [GlyCompare](https://github.com/LewisLabUCSD/GlyCompare/) and a command line tool [GlyCompareCT](https://github.com/yuz682/GlyCompareCT). The parameters in gray box refers to the GlyCompare command line tool. 
+
 
 ## Input Files
 
@@ -126,7 +129,7 @@ Add `-d` if you want to draw cluster maps, including pseudo_profile_clustering, 
 
 The reference motif vector is synthesized through past datasets and is used during glyCompare analysis to generate more complete motifs. It is automatically expanded with new datasets. 
 
-# Install GlyCompare
+# Install GlyCompare Python library
 
 - `git clone` the glyCompare repository. 
 
@@ -137,3 +140,20 @@ The reference motif vector is synthesized through past datasets and is used duri
   `conda env create -f environment.yml`
 
 - Now you can use Jupyter notebook to open `glyCompare_working_bench.ipynb` and follow the instructions inside to proceed with glyCompare functions. 
+
+# Install GlyCompareCT 
+
+```bash
+# get the repo
+git clone https://github.com/yuz682/GlyCompareCT.git
+# enter the repo
+cd GlyCompareCT
+
+# Create the environment with all required dependencies installed.
+conda env create -f environment.yml
+
+# Activate conda environment
+conda activate glyCompareCT_env
+```
+
+For specific GlyCompare instruction, please refer to (https://github.com/yuz682/GlyCompareCT)
