@@ -112,20 +112,20 @@ Add `-d` if you want to draw cluster maps, including pseudo_profile_clustering, 
    [[https://github.com/LewisLabUCSD/GlyCompare/blob/dev/wiki_pictures/example_profile_clustering.svg]]
 </details>
 
-### 4. For Composition mode
+### 3. For Composition mode
 
 #### a. Input files
 
 - Glycan abundance table `-a TABLE_PATH`
 - Variable annotation table `-v TABLE_PATH`
 
-### 5. Please select input data normalization
+### 4. Please select input data normalization
 
 - no normalization `-n none`: Use the raw abundance data
 - min-max normalization `-n min-max`: each element x is set to (x - min) / (max - min).
 - probabilistic quotient normalization `-n prob_quot`: A commonly seen normalization method in biological data described in [_Dieterle et al. 2006_](https://pubs.acs.org/doi/10.1021/ac051632c)
 
-### 6. Download reference motif vector
+### 5. Download reference motif vector
 
 The reference motif vector is synthesized through past datasets and is used during glyCompare analysis to generate more complete motifs. It is automatically expanded with new datasets. 
 
