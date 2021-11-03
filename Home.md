@@ -131,13 +131,18 @@ The reference motif vector is synthesized through past datasets and is used duri
 
 # Install GlyCompare Python library
 
-- `git clone` the glyCompare repository. 
+```bash
+# get the repo
+git clone https://github.com/LewisLabUCSD/GlyCompare.git
+# enter the repo
+cd GlyCompare
+# change working branch
+git checkout dev
 
-- Enter the repository and change to `dev` branch through `git checkout dev`
+# Create the environment with all required dependencies installed.
+conda env create -f environment.yml
 
-- You will find an `environment.yml` file within the folder. To set up the dependencies for glyCompare, you need to set up a conda environment through 
-
-  `conda env create -f environment.yml`
+```
 
 - Now you can use Jupyter notebook to open `glyCompare_working_bench.ipynb` and follow the instructions inside to proceed with glyCompare functions. 
 
