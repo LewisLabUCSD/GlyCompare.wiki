@@ -142,6 +142,9 @@ git checkout dev
 # Create the environment with all required dependencies installed.
 conda env create -f environment.yml
 
+# To add the virtual environment as a kernel on Jupyter Notebook
+conda install -c anaconda ipykernel
+python -m ipykernel install --user --name=glyCompare_env
 ```
 
 Now you can use Jupyter notebook to open `glyCompare_working_bench.ipynb` and follow the instructions inside to proceed with glyCompare functions. 
