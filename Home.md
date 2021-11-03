@@ -156,4 +156,4 @@ conda env create -f environment.yml
 conda activate glyCompareCT_env
 ```
 
-For specific GlyCompare instruction, please refer to (https://github.com/yuz682/GlyCompareCT)
+For specific GlyCompare instruction, please refer to https://github.com/yuz682/GlyCompareCT
