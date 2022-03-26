@@ -23,9 +23,9 @@ Currently, GlyCompare is available as a Python package [GlyCompare](https://gith
     [[https://github.com/LewisLabUCSD/GlyCompare/blob/dev/wiki_pictures/example_abundance_table.png]]
   </details>
 
-#### c. Variable Annotation
+#### c. Glycan Annotation
 
-- This is a CSV file named as \<Dataset Name\>_variable_annotation.csv, where \<Dataset Name\> is exactly the one you filled in the Dataset Name section. 
+- This is a CSV file named as \<Dataset Name\>_glycan_annotation.csv, where \<Dataset Name\> is exactly the one you filled in the Dataset Name section. 
 - The annotation file should have a column called "Name" that contains glycan names. Dependent on whether your dataset is compositional or structural, the other required column is either "Glycan Structure" for structural data or "Composition" for compositional data. 
 - Structureal data includes **IUPAC-extended, glycoCT, WURCS, glytoucan_id, and linear_code**. 
       <details>
@@ -51,7 +51,7 @@ Currently, GlyCompare is available as a Python package [GlyCompare](https://gith
 #### a. Input files
 
 - Glycan abundance table `-a TABLE_PATH`
-- Variable annotation table `-v TABLE_PATH`
+- Glycan annotation table `-v TABLE_PATH`
 
 #### b. Linkage information
 
@@ -117,7 +117,7 @@ Add `-d` if you want to draw cluster maps, including pseudo_profile_clustering, 
 #### a. Input files
 
 - Glycan abundance table `-a TABLE_PATH`
-- Variable annotation table `-v TABLE_PATH`
+- Glycan annotation table `-v TABLE_PATH`
 
 ### 4. Please select input data normalization
 
